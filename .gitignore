@@ -1,0 +1,11 @@
+target/
+*.class
+*.log
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.recommenders/
+dependency-reduced-pom.xml
+.DS_Store
