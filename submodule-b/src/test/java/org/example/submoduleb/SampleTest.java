@@ -18,7 +18,7 @@ public class SampleTest {
 
     @Test
     public void testMock() {
-        when(mockList.get(0)).thenReturn("world");
-        assertNotNull(mockList.get(0));
+        when(mockList.getFirst()).thenReturn("world");
+        assertNotNull(mockList.getFirst());
     }
 }
